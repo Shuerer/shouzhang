@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "type": "skill",
+  "slug": "artistic-photo-collage-postcard",
+  "name": "artistic-photo-collage-postcard",
+  "display_name": "照片手帐skill",
+  "version": "0.6.2",
+  "version_tag": "v0.6.2",
+  "description": "本地选择5—10张真实照片，以独立亮度的满版照片背景、自由构图、形状蒙版和可选多行注释制作Plog，保护源文件并先预览确认。",
+  "publisher": {
+    "type": "fde",
+    "id": "local-draft",
+    "name": "本地草稿，发布者身份未确认"
+  },
+  "submission_intent": "general",
+  "distribution": {
+    "tier": "standard",
+    "visibility": {
+      "scope": "pending"
+    }
+  },
+  "install_policy": {
+    "install": "optional",
+    "update": "manual"
+  },
+  "capabilities": {
+    "disk_read": true,
+    "disk_write": true,
+    "network": false,
+    "destructive": true,
+    "browser_automation": false,
+    "memory": false,
+    "cron": false
+  },
+  "requires": {
+    "python": ">=3.9",
+    "pillow": ">=11.3,<12"
+  },
+  "selfcheck": "scripts/selfcheck.py",
+  "tested_with": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.9.13",
+    "pillow": "11.3.0"
+  },
+  "lifecycle": "draft"
+}

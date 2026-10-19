@@ -1,0 +1,30 @@
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+
+# Local inputs, generated work, and platform receipts
+/素材/
+/output/
+/dist/
+/verification/
+*.zip
+leapopen-receipt-*.json*
+
+# Operating system files
+.DS_Store
+Thumbs.db

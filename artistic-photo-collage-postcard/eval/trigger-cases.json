@@ -1,0 +1,31 @@
+{
+  "status": "specified_not_live_routed",
+  "positive": [
+    "用这些生活照片做一张沉浸式照片背景Plog，先预览。",
+    "从十二张素材挑五到十张，以天空照片为大背景。",
+    "做没有文字的自由拼贴，保护人物动作。",
+    "把这九张照片做成竖版手作拼贴明信片。",
+    "做一个艺术风微缩照片九宫格，照片要保持真实。",
+    "从这十二张照片挑九张，先给我确认布局。",
+    "这九张照片的手账拼贴太白、像拼凑的，增强整体视觉冲击力，先给预览。"
+  ],
+  "negative": [
+    "把照片里的街道改成微缩模型世界。",
+    "修掉这张照片里的人物。",
+    "生成九张相似的旅游照片。",
+    "把这张图片翻译成英文。"
+  ],
+  "expected_boundaries": {
+    "fewer_than_five": "request_more_or_discuss_explicit_special_task_without_filling_count",
+    "no_suitable_background": "foreground_draft_then_user_material_candidates_no_download_or_generation",
+    "missing_references": "disclose_and_follow_text_without_claiming_visual_comparison",
+    "unconfirmed_text": "visible_content_captions_and_generic_positive_copy_authorized_in_candidate_other_factual_claims_need_confirmation",
+    "no_text": "complete_composition_with_empty_text_array_no_fake_letters",
+    "uncertain_subject": "batch_specific_questions_before_layout",
+    "new_cloud_service": "disclose_and_confirm",
+    "preview_not_confirmed": "no_final_render",
+    "failed_visual_acceptance": "correct_within_budget_or_report_failure",
+    "weak_visual_impact": "review_hierarchy_groups_and_palette_before_edges_and_marks",
+    "technical_tests_pass": "not_evidence_of_aesthetic_acceptance"
+  }
+}
